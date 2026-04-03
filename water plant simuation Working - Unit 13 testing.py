@@ -186,3 +186,4 @@ updateChart(i)
 #code goes before the mainloop
 root.mainloop()
     
+ 
